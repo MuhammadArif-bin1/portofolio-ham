@@ -20,6 +20,24 @@ interface Milestone {
 const milestones: Milestone[] = [
   {
     year: "2026",
+    category: "Penghargaan Magang",
+    title: "PT BPR Hasamitra Jawa Barat",
+    description:
+      "Sertifikat Penghargaan atas penyelesaian program magang di PT BPR Hasamitra Jabar periode Agustus - November 2026.",
+    link: "/Sertifikat/Sertifikat Penghargaan PT BPR Hasamitra Jawa Barat.pdf",
+    linkLabel: "Lihat Sertifikat (PDF)",
+    side: "left",
+    stripeClass: "stripe-green",
+    photos: [
+      {
+        src: "/Sertifikat/sertifikat-hasamitra.png",
+        alt: "Sertifikat Penghargaan Magang - PT BPR Hasamitra Jawa Barat",
+        badge: "Magang 2026",
+      },
+    ],
+  },
+  {
+    year: "2026",
     category: "Sertifikasi Web",
     title: "Dicoding Indonesia",
     description:
@@ -475,13 +493,13 @@ function DetailPanel({
 
   return (
     <div
-      className="mt-8 sm:mt-10 max-w-xl mx-auto text-center px-4"
+      className="mt-6 sm:mt-10 max-w-xl mx-auto text-center px-2 sm:px-4"
       style={{
         animation: "fadeIn 0.5s ease forwards",
       }}
     >
       {/* Category + Year Badge (Replaces old emoji icon) */}
-      <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#00ffd2]/10 border border-[#00ffd2]/30 text-[#00ffd2] text-xs font-semibold tracking-wider uppercase mb-3 shadow-sm shadow-[#00ffd2]/10">
+      <div className="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-[#00ffd2]/10 border border-[#00ffd2]/30 text-[#00ffd2] text-xs font-semibold tracking-wider uppercase mb-3 shadow-sm shadow-[#00ffd2]/10">
         <span>Tahun {milestone.year}</span>
         {milestone.category && (
           <>
@@ -502,13 +520,13 @@ function DetailPanel({
       </p>
 
       {/* Action buttons */}
-      <div className="flex items-center justify-center gap-3 sm:gap-4 flex-wrap">
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-xs sm:max-w-none mx-auto">
         {/* Certificate / Detail Link */}
         <a
           href={milestone.link}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#00ffd2] to-[#00b894] text-slate-950 font-bold text-xs sm:text-sm shadow-lg shadow-[#00ffd2]/20 hover:shadow-[#00ffd2]/40 hover:scale-105 active:scale-95 transition-all"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#00ffd2] to-[#00b894] text-slate-950 font-bold text-xs sm:text-sm shadow-lg shadow-[#00ffd2]/20 hover:shadow-[#00ffd2]/40 hover:scale-105 active:scale-95 transition-all"
         >
           {isPdf ? (
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -536,7 +554,7 @@ function DetailPanel({
         {milestone.photos && milestone.photos.length > 0 && (
           <button
             onClick={() => onPhotoClick(milestone.photos!, 0)}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-slate-900/90 text-[#00ffd2] border border-[#00ffd2]/30 hover:border-[#00ffd2]/60 hover:bg-[#00ffd2]/10 font-medium text-xs sm:text-sm transition-all hover:scale-105 active:scale-95 cursor-pointer shadow-md"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-slate-900/90 text-[#00ffd2] border border-[#00ffd2]/30 hover:border-[#00ffd2]/60 hover:bg-[#00ffd2]/10 font-medium text-xs sm:text-sm transition-all hover:scale-105 active:scale-95 cursor-pointer shadow-md"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <rect x="3" y="3" width="18" height="18" rx="2" />
@@ -669,7 +687,7 @@ export default function Timeline() {
             <div
               className="relative mx-auto select-none"
               style={{
-                height: isMobile ? "370px" : "410px",
+                height: isMobile ? "340px" : "410px",
                 transformStyle: "preserve-3d",
                 touchAction: "pan-y",
               }}

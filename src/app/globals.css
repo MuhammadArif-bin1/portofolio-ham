@@ -39,6 +39,11 @@
   --font-space-grotesk: var(--font-space-grotesk);
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
 body {
   background-color: var(--color-surface);
   color: var(--color-on-surface);

@@ -159,37 +159,38 @@ export default function SmartboxPage() {
       </div>
 
       {/* Top Navbar */}
-      <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between w-full px-6 md:px-12 py-4 border-b bg-slate-950/95 border-slate-800/50 shadow-[0_10px_30px_rgba(0,0,0,0.3)] backdrop-blur-xl">
+      <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between gap-3 w-full px-4 sm:px-6 md:px-12 py-3.5 sm:py-4 border-b bg-slate-950/95 border-slate-800/50 shadow-[0_10px_30px_rgba(0,0,0,0.3)] backdrop-blur-xl">
         <Link
           href="/#projects"
-          className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400 hover:text-emerald-300 transition-colors group"
+          className="flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-emerald-400 hover:text-emerald-300 transition-colors group shrink-0"
         >
           <svg
-            className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform"
+            className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform shrink-0"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
           >
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
-          Kembali ke Portfolio
+          <span>Kembali ke Portfolio</span>
         </Link>
-        <span className="text-xs font-bold tracking-widest text-slate-500 uppercase font-mono">
-          Proyek Unggulan 2026
+        <span className="text-[10px] sm:text-xs font-bold tracking-wider sm:tracking-widest text-slate-500 uppercase font-mono truncate">
+          <span className="hidden sm:inline">Proyek Unggulan 2026</span>
+          <span className="sm:hidden">Proyek 2026</span>
         </span>
       </nav>
 
       {/* Main Content Area */}
-      <main className="flex-1 w-full max-w-7xl mx-auto px-6 md:px-12 pt-28 pb-20 relative z-10">
+      <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 pt-24 sm:pt-28 pb-14 sm:pb-20 relative z-10">
         {/* Header Section */}
-        <div className="mb-12 text-left">
-          <span className="px-3.5 py-1 text-xs font-bold tracking-widest text-emerald-400 uppercase rounded-full bg-slate-900 border border-emerald-500/30">
+        <div className="mb-8 sm:mb-12 text-left">
+          <span className="px-3.5 py-1 text-[11px] sm:text-xs font-bold tracking-widest text-emerald-400 uppercase rounded-full bg-slate-900 border border-emerald-500/30">
             Smart Home AI / IoT
           </span>
-          <h1 className="mt-4 text-3xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 tracking-tight leading-tight font-space-grotesk">
+          <h1 className="mt-4 text-2xl sm:text-3xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 tracking-tight leading-tight font-space-grotesk">
             Asisten Ruang Pintar dengan Fitur AI Smartbox Assistant
           </h1>
-          <p className="mt-4 text-base md:text-lg text-slate-400 max-w-4xl leading-relaxed font-inter">
+          <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-slate-400 max-w-4xl leading-relaxed font-inter">
             Asisten ruang pintar berbasis IoT dan AI yang dirancang untuk membantu memantau kondisi lingkungan, mengontrol catu daya stop kontak, serta berfungsi sebagai sarana hiburan cerdas di dalam ruangan dengan asisten suara AI dua arah.
           </p>
         </div>
@@ -365,12 +366,12 @@ export default function SmartboxPage() {
             <div className="group rounded-2xl border border-slate-800 bg-slate-900/60 p-3 shadow-2xl flex flex-col hover:border-cyan-500/40 transition-colors duration-300">
               {/* Browser Window Header */}
               <div className="flex items-center gap-2 px-2 pb-3 border-b border-slate-800/80">
-                <div className="w-3 h-3 rounded-full bg-red-500/80" />
-                <div className="w-3 h-3 rounded-full bg-yellow-500/80" />
-                <div className="w-3 h-3 rounded-full bg-green-500/80" />
-                <div className="flex-1 ml-4 bg-slate-950 px-3 py-1 rounded-md text-[10px] text-slate-500 font-mono flex items-center justify-between border border-slate-800">
-                  <span>smartbox-asisten.vercel.app/admin</span>
-                  <svg className="w-3 h-3 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-red-500/80 shrink-0" />
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-yellow-500/80 shrink-0" />
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-green-500/80 shrink-0" />
+                <div className="flex-1 min-w-0 ml-2 sm:ml-4 bg-slate-950 px-2.5 sm:px-3 py-1 rounded-md text-[10px] text-slate-500 font-mono flex items-center justify-between gap-2 border border-slate-800">
+                  <span className="truncate">smartbox-asisten.vercel.app/admin</span>
+                  <svg className="w-3 h-3 text-slate-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -433,7 +434,7 @@ export default function SmartboxPage() {
                   href="https://smartbox-asisten.vercel.app/admin"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-2 text-xs font-semibold tracking-wider text-slate-950 uppercase transition-all rounded-full bg-gradient-to-r from-cyan-400 to-emerald-400 hover:shadow-[0_0_15px_rgba(34,211,238,0.4)] active:scale-95 font-space-grotesk"
+                  className="w-full sm:w-auto justify-center flex items-center gap-2 px-5 py-2.5 sm:py-2 text-xs font-semibold tracking-wider text-slate-950 uppercase transition-all rounded-full bg-gradient-to-r from-cyan-400 to-emerald-400 hover:shadow-[0_0_15px_rgba(34,211,238,0.4)] active:scale-95 font-space-grotesk"
                 >
                   Buka Dashboard Web
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -447,7 +448,7 @@ export default function SmartboxPage() {
       </main>
 
       {/* Footer */}
-      <footer className="py-12 text-sm text-center border-t border-slate-800 bg-slate-950/90 text-slate-500 relative z-20">
+      <footer className="py-8 sm:py-12 px-4 text-sm text-center border-t border-slate-800 bg-slate-950/90 text-slate-500 relative z-20">
         <p>© 2026 Alfareza Kamal Santoso. Asisten AI Smartbox Project.</p>
         <div className="flex items-center justify-center gap-6 mt-4">
           <Link className="hover:text-emerald-400 transition-colors" href="/#beranda">

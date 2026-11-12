@@ -14,14 +14,14 @@ export default function Navbar() {
         {/* Brand / Logo on mobile only, hidden on desktop to keep clean centered links */}
         <a
           href="#"
-          className="md:hidden font-space-grotesk font-black text-xs sm:text-sm tracking-wider text-white hover:text-[#00ffd2] transition-colors flex items-center gap-2"
+          className="md:hidden shrink-0 font-space-grotesk font-black text-xs sm:text-sm tracking-wider text-white hover:text-[#00ffd2] transition-colors flex items-center gap-2"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-[#00ffd2] animate-pulse" />
           <span>ARIF GIOVANNI</span>
         </a>
 
         {/* Centered Desktop Nav Links */}
-        <div className="flex items-center gap-6 sm:gap-7 lg:gap-9 mx-auto">
+        <div className="hidden md:flex items-center gap-6 lg:gap-9 mx-auto">
           <a
             className="text-xs md:text-sm font-bold tracking-wider uppercase text-[#00ffd2] transition-colors hover:text-[#00ffd2]"
             href="#"
@@ -57,7 +57,8 @@ export default function Navbar() {
           <button
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle Menu"
-            className="md:hidden w-9 h-9 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-[#00ffd2] transition-colors cursor-pointer"
+            aria-expanded={isOpen}
+            className="md:hidden w-10 h-10 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-[#00ffd2] transition-colors cursor-pointer"
           >
             {isOpen ? (
               <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">

@@ -27,8 +27,8 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <footer className="relative z-10 bg-[#050b16]/90 border-t border-slate-900/80 py-12">
-        <div className="flex flex-col md:flex-row justify-between items-center w-full px-8 max-w-7xl mx-auto gap-6">
+      <footer className="relative z-10 bg-[#050b16]/90 border-t border-slate-900/80 py-8 sm:py-12">
+        <div className="flex flex-col md:flex-row justify-between items-center w-full px-4 sm:px-8 max-w-7xl mx-auto gap-4 sm:gap-6">
           <div className="font-space-grotesk font-black text-[#00ffd2] text-xl tracking-wider">
             ARIF GIOVANNI
           </div>

@@ -105,7 +105,7 @@ const projects: Project[] = [
       "Website profil resmi perbankan PT BPR Hasamitra Jawa Barat. Menampilkan portofolio produk tabungan & deposito, legalitas OJK & LPS, serta formulir pengajuan kredit digital.",
     tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
     image: "/Background/landing-page-hasamitra.png",
-    demoUrl: "https://website-hasamitra.vercel.app",
+    demoUrl: "https://www.hmjbproduk.web.id ",
     githubUrl: "#",
     buttonText: "Kunjungi Website",
   },
@@ -119,8 +119,8 @@ const projects: Project[] = [
     description:
       "Aplikasi pengelolaan permintaan Alat Tulis Kantor karyawan dengan katalog barang terstruktur, live monitoring stok fisik gudang, serta workflow approval bertingkat bagi manajemen.",
     tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
-    image: "/Background/pengajuan-atk.png",
-    demoUrl: "https://pengajuan-atk.vercel.app",
+    image: "/Background/Pengajuan ATK.png",
+    demoUrl: "https://www.atkhmjb.web.id",
     githubUrl: "#",
     buttonText: "Kunjungi Website",
   },
@@ -135,7 +135,7 @@ const projects: Project[] = [
       "Simulator produk perbankan digital untuk estimasi imbal hasil deposito gross & net (PPh final), kalkulasi skema cicil emas batangan, dengan sinkronisasi database cloud Supabase.",
     tech: ["React", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"],
     image: "/Background/kalkulator-produk.png",
-    demoUrl: "https://kalkulator-theta-snowy.vercel.app",
+    demoUrl: "https://kalkulator-five-sigma.vercel.app",
     githubUrl: "#",
     buttonText: "Kunjungi Website",
   },
@@ -229,7 +229,7 @@ export default function Projects() {
           <span className="w-1.5 h-1.5 rounded-full bg-[#00ffd2] animate-pulse" />
           KARYA &amp; INOVASI TERPILIH
         </div>
-        <h2 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-black font-space-grotesk text-white tracking-tight uppercase leading-none">
+        <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black font-space-grotesk text-white tracking-tight uppercase leading-none">
           PROYEK <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00ffd2] via-teal-200 to-[#00ffd2]">UNGGULAN</span>
         </h2>
         <p className="text-slate-400 font-inter text-xs sm:text-sm md:text-base mt-3 sm:mt-4 max-w-2xl mx-auto leading-relaxed font-normal px-2 sm:px-0">
@@ -237,13 +237,13 @@ export default function Projects() {
         </p>
 
         {/* Interactive Filter Pills */}
-        <div className="flex items-center justify-center gap-1.5 sm:gap-2.5 md:gap-3 flex-wrap mt-6 sm:mt-8 px-2">
+        <div className="flex items-center justify-center gap-2 sm:gap-2.5 md:gap-3 flex-wrap mt-6 sm:mt-8 px-1 sm:px-2">
           {filterTabs.map((tab) => (
             <button
               key={tab.id}
               onClick={() => setActiveFilter(tab.id)}
               className={`px-3 sm:px-4.5 py-1.5 sm:py-2 rounded-xl text-[11px] sm:text-xs md:text-sm font-bold font-space-grotesk uppercase tracking-wider transition-all duration-300 cursor-pointer flex items-center gap-1.5 sm:gap-2 active:scale-95 ${activeFilter === tab.id
-                ? "bg-gradient-to-r from-[#00ffd2] to-[#00b894] text-slate-950 shadow-lg shadow-[#00ffd2]/25 scale-105"
+                ? "bg-gradient-to-r from-[#00ffd2] to-[#00b894] text-slate-950 shadow-lg shadow-[#00ffd2]/25 sm:scale-105"
                 : "bg-slate-900/70 hover:bg-slate-800 text-slate-400 hover:text-white border border-slate-800 hover:border-slate-700"
                 }`}
             >
@@ -262,14 +262,14 @@ export default function Projects() {
       </div>
 
       {/* Grid container (Responsive: 1 col on mobile, 2 cols on tablet, 3 cols on large desktop) */}
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6 lg:gap-7 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-6 lg:gap-7 max-w-7xl mx-auto">
         {filteredProjects.map((project, idx) => {
           const isRealGithub = project.githubUrl && project.githubUrl !== "#";
 
           return (
             <article
               key={project.id}
-              className="group relative rounded-2xl sm:rounded-3xl p-4.5 sm:p-5 md:p-6 overflow-hidden flex flex-col h-full bg-gradient-to-b from-[#091322]/90 via-[#050b16]/95 to-[#020610]/95 backdrop-blur-2xl border border-white/[0.08] hover:border-[#00ffd2]/45 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.8),inset_0_1px_1px_rgba(255,255,255,0.06)] hover:shadow-[0_24px_50px_-12px_rgba(0,255,210,0.18),0_0_30px_rgba(0,255,210,0.06),inset_0_1px_1px_rgba(255,255,255,0.15)] hover:-translate-y-1.5 transition-all duration-300 ease-out"
+              className="group relative rounded-2xl sm:rounded-3xl p-4 sm:p-5 md:p-6 overflow-hidden flex flex-col h-full bg-gradient-to-b from-[#091322]/90 via-[#050b16]/95 to-[#020610]/95 backdrop-blur-2xl border border-white/[0.08] hover:border-[#00ffd2]/45 shadow-[0_12px_40px_-15px_rgba(0,0,0,0.8),inset_0_1px_1px_rgba(255,255,255,0.06)] hover:shadow-[0_24px_50px_-12px_rgba(0,255,210,0.18),0_0_30px_rgba(0,255,210,0.06),inset_0_1px_1px_rgba(255,255,255,0.15)] hover:-translate-y-1.5 transition-all duration-300 ease-out"
             >
               {/* Subtle top-corner ambient neon glow effect */}
               <div className="absolute -top-24 -right-24 w-44 h-44 sm:w-52 sm:h-52 bg-[#00ffd2]/5 rounded-full blur-3xl pointer-events-none group-hover:bg-[#00ffd2]/14 transition-all duration-700" />
@@ -371,7 +371,7 @@ export default function Projects() {
                         d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
                       />
                     </svg>
-                    <span className="hidden xs:inline sm:inline">GitHub</span>
+                    <span className="inline">GitHub</span>
                   </Link>
                 ) : (
                   <div
