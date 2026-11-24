@@ -158,6 +158,78 @@ const milestones: Milestone[] = [
       },
     ],
   },
+  {
+    year: "2022",
+    category: "Sertifikasi Profesi (LSP)",
+    title: "LSP SMK Al-Muhtadin",
+    description:
+      "Sertifikat Uji Kompetensi Kerja KKNI Level II Klaster Konfigurasi Perangkat Jaringan Komputer oleh LSP SMK Al-Muhtadin.",
+    link: "/Sertifikat/sertifikat smk .pdf",
+    linkLabel: "Lihat Sertifikat (PDF)",
+    side: "right",
+    stripeClass: "stripe-purple",
+    photos: [
+      {
+        src: "/Sertifikat/sertifikat-lsp-smk.png",
+        alt: "Sertifikat LSP SMK Al-Muhtadin - KKNI Level II Klaster Jaringan",
+        badge: "KKNI Level II",
+      },
+    ],
+  },
+  {
+    year: "2022",
+    category: "Uji Kompetensi Jaringan",
+    title: "PT Bonet Utama",
+    description:
+      "Sertifikat Uji Kompetensi Keahlian (UKK) Teknik Komputer dan Jaringan dengan predikat Kompeten oleh PT Bonet Utama.",
+    link: "/Sertifikat/sertifikat bonet.pdf",
+    linkLabel: "Lihat Sertifikat (PDF)",
+    side: "left",
+    stripeClass: "stripe-blue",
+    photos: [
+      {
+        src: "/Sertifikat/sertifikat-bonet.png",
+        alt: "Sertifikat PT Bonet Utama - Uji Kompetensi Keahlian (UKK) TKJ",
+        badge: "UKK TKJ",
+      },
+    ],
+  },
+  {
+    year: "2022",
+    category: "Praktek Kerja Industri",
+    title: "Prakerin SMK Al-Muhtadin",
+    description:
+      "Sertifikat Praktek Kerja Industri (Prakerin/PKL) kompetensi keahlian Teknik Komputer dan Jaringan dalam pola Pendidikan Sistem Ganda.",
+    link: "/Sertifikat/sertifikat pkl.pdf",
+    linkLabel: "Lihat Sertifikat (PDF)",
+    side: "right",
+    stripeClass: "stripe-green",
+    photos: [
+      {
+        src: "/Sertifikat/sertifikat-pkl.png",
+        alt: "Sertifikat Prakerin PKL - SMK Al-Muhtadin",
+        badge: "Prakerin TKJ",
+      },
+    ],
+  },
+  {
+    year: "2019",
+    category: "Pelatihan Kepemimpinan",
+    title: "LDKS SMK Al-Muhtadin",
+    description:
+      "Sertifikat Latihan Dasar Kepemimpinan Siswa (LDKS) bertema pembentukan karakter siswa yang cerdas, disiplin, mandiri, dan berakhlak.",
+    link: "/Sertifikat/sertifikat latihan dasar kepemimpinan.pdf",
+    linkLabel: "Lihat Sertifikat (PDF)",
+    side: "left",
+    stripeClass: "stripe-gold",
+    photos: [
+      {
+        src: "/Sertifikat/sertifikat-ldks.png",
+        alt: "Sertifikat Latihan Dasar Kepemimpinan Siswa (LDKS) - SMK Al-Muhtadin",
+        badge: "LDKS 2019",
+      },
+    ],
+  },
 ];
 
 /* ─── Lightbox Gallery Modal ─── */
