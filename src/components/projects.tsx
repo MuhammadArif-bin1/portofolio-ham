@@ -112,7 +112,7 @@ const projects: Project[] = [
   {
     id: 7,
     year: "2026",
-    title: "Portal Pengadaan ATK",
+    title: "Portal Pengajuan ATK",
     category: "Internal Office System",
     badge: "Inventory ERP",
     filterType: "web-erp",
@@ -127,7 +127,7 @@ const projects: Project[] = [
   {
     id: 8,
     year: "2026",
-    title: "Kalkulator Simulasi Finansial",
+    title: "Kalkulator Produk BPR Hasamitra Jawa Barat",
     category: "Fintech Simulator",
     badge: "Financial Tool",
     filterType: "fintech",
@@ -196,6 +196,36 @@ const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
     image: "/Background/kopi-gaspoll.png",
     demoUrl: "#",
+    githubUrl: "#",
+    buttonText: "Kunjungi Website",
+  },
+  {
+    id: 13,
+    year: "2026",
+    title: "Human Resource Information System (HRIS)",
+    category: "Enterprise HR System",
+    badge: "HRIS Portal",
+    filterType: "web-erp",
+    description:
+      "Portal Enterprise Human Resource Information System untuk manajemen kepegawaian BPR Hasamitra Jawa Barat, mencakup pengelolaan data karyawan, administrasi SDM, dan operasional HR terpadu.",
+    tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    image: "/Background/HRIS.png",
+    demoUrl: "https://hris-flame.vercel.app",
+    githubUrl: "#",
+    buttonText: "Kunjungi Website",
+  },
+  {
+    id: 14,
+    year: "2026",
+    title: "E-Promosi",
+    category: "Marcomm & Promo System",
+    badge: "E-Promosi",
+    filterType: "web-erp",
+    description:
+      "Portal sentralisasi pengajuan dan manajemen materi promosi Divisi Marcomm Bank Perekonomian Rakyat Hasamitra Jawa Barat untuk alur pengajuan, peninjauan, dan pengelolaan materi promosi.",
+    tech: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    image: "/Background/promosi.png",
+    demoUrl: "https://e-promosi.vercel.app",
     githubUrl: "#",
     buttonText: "Kunjungi Website",
   },
@@ -287,13 +317,36 @@ export default function Projects() {
 
               {/* Image Showcase Frame */}
               <div className="relative aspect-video w-full overflow-hidden rounded-xl sm:rounded-2xl border border-white/[0.06] group-hover:border-[#00ffd2]/30 transition-all mb-4 sm:mb-5 bg-slate-950">
-                <img
-                  alt={project.title}
-                  src={project.image}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
+                {project.image ? (
+                  <img
+                    alt={project.title}
+                    src={project.image}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out"
+                  />
+                ) : (
+                  <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#071426] via-[#040c18] to-[#020813] text-slate-500 p-4 select-none">
+                    <div className="w-10 h-10 rounded-xl bg-[#00ffd2]/5 border border-[#00ffd2]/20 flex items-center justify-center mb-2 text-[#00ffd2]/60">
+                      <svg
+                        className="w-5 h-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.75"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      >
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                        <circle cx="8.5" cy="8.5" r="1.5" />
+                        <polyline points="21 15 16 10 5 21" />
+                      </svg>
+                    </div>
+                    <span className="font-mono text-[10px] uppercase tracking-widest text-slate-500 text-center">
+                      Preview Belum Tersedia
+                    </span>
+                  </div>
+                )}
 
                 {/* Subtle dark vignette overlay for depth */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#040a16] via-transparent to-transparent opacity-80" />
